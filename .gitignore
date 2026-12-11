@@ -1,0 +1,16 @@
+# Segredos: nunca enviar
+.env
+credentials.json
+token.json
+
+# Dados locais (banco, conversas, vetores)
+data/
+
+# PDFs pessoais
+documentos/*
+!documentos/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
